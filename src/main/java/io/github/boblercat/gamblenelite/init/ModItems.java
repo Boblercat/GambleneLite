@@ -76,6 +76,9 @@ public final class ModItems {
     // Chips Maker
     public static final Item CHIPS_MAKER = setup(new ItemBlock(ModBlocks.CHIPS_MAKER), "chips_maker");
 
+    // Ante Reader
+    public static final Item ANTE_READER = setup(new ItemBlock(ModBlocks.ANTE_READER), "ante_reader");
+
     private ModItems() {
     }
 

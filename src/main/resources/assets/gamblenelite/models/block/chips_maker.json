@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "side": "gamblenelite:blocks/chips_maker_side",
+    "top": "gamblenelite:blocks/chips_maker_top",
+    "bottom": "gamblenelite:blocks/chips_maker_top"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "GVG",
+    "CIO",
+    "WWW"
+  ],
+  "key": {
+    "G": {
+      "type": "forge:ore_dict",
+      "ore": "ingotGold"
+    },
+    "V": {
+      "type": "forge:ore_dict",
+      "ore": "ingotGilver"
+    },
+    "C": {
+      "item": "minecraft:clock"
+    },
+    "I": {
+      "type": "forge:ore_dict",
+      "ore": "ingotIron"
+    },
+    "O": {
+      "item": "minecraft:compass"
+    },
+    "W": {
+      "type": "forge:ore_dict",
+      "ore": "plankWood"
+    }
+  },
+  "result": {
+    "item": "gamblenelite:slot_machine"
+  }
+}

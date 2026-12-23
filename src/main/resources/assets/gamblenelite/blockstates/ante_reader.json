@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "normal": {
+      "model": "gamblenelite:ante_reader"
+    }
+  }
+}

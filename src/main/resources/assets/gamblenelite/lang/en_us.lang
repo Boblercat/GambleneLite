@@ -3,6 +3,7 @@ itemGroup.gamblenelite=Gamblene Lite
 tile.gamblenelite.silver_ore.name=Silver Ore
 tile.gamblenelite.slot_machine.name=Slot Machine
 tile.gamblenelite.chips_maker.name=Chips Maker
+tile.gamblenelite.ante_reader.name=Ante Reader
 item.gamblenelite.silver_ingot.name=Silver Ingot
 item.gamblenelite.gilver_ingot.name=Gilver Ingot
 
@@ -41,6 +42,7 @@ item.gamblenelite.river.name=River
 item.gamblenelite.staked_book.name=Staked Book
 
 gui.gamblenelite.slot_machine.play=Play
+gui.gamblenelite.ante_reader.empty=This item has no stakes.
 
 # Stakes. In descriptions, %s is a number from the stake's class and %% is a percent sign.
 stake.gamblenelite.house_money.name=House Money
