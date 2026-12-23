@@ -1,0 +1,16 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "ingotGold"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "ingotSilver"
+    }
+  ],
+  "result": {
+    "item": "gamblenelite:gilver_ingot"
+  }
+}

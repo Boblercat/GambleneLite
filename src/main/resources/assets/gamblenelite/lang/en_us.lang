@@ -1,0 +1,37 @@
+itemGroup.gamblenelite=Gamblene Lite
+
+tile.gamblenelite.silver_ore.name=Silver Ore
+item.gamblenelite.silver_ingot.name=Silver Ingot
+item.gamblenelite.gilver_ingot.name=Gilver Ingot
+
+item.gamblenelite.silver_sword.name=Silver Sword
+item.gamblenelite.silver_pickaxe.name=Silver Pickaxe
+item.gamblenelite.silver_axe.name=Silver Axe
+item.gamblenelite.silver_shovel.name=Silver Shovel
+item.gamblenelite.silver_hoe.name=Silver Hoe
+item.gamblenelite.silver_helmet.name=Silver Helmet
+item.gamblenelite.silver_chestplate.name=Silver Chestplate
+item.gamblenelite.silver_leggings.name=Silver Leggings
+item.gamblenelite.silver_boots.name=Silver Boots
+
+item.gamblenelite.gilver_sword.name=Gilver Sword
+item.gamblenelite.gilver_pickaxe.name=Gilver Pickaxe
+item.gamblenelite.gilver_axe.name=Gilver Axe
+item.gamblenelite.gilver_shovel.name=Gilver Shovel
+item.gamblenelite.gilver_hoe.name=Gilver Hoe
+item.gamblenelite.gilver_helmet.name=Gilver Helmet
+item.gamblenelite.gilver_chestplate.name=Gilver Chestplate
+item.gamblenelite.gilver_leggings.name=Gilver Leggings
+item.gamblenelite.gilver_boots.name=Gilver Boots
+
+item.gamblenelite.white_chip.name=White Chip
+item.gamblenelite.red_chip.name=Red Chip
+item.gamblenelite.blue_chip.name=Blue Chip
+item.gamblenelite.green_chip.name=Green Chip
+item.gamblenelite.black_chip.name=Black Chip
+
+item.gamblenelite.small_blind.name=Small Blind
+item.gamblenelite.large_blind.name=Large Blind
+item.gamblenelite.flop.name=Flop
+item.gamblenelite.turn.name=Turn
+item.gamblenelite.river.name=River

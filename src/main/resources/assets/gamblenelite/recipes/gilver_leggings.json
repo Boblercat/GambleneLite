@@ -1,0 +1,17 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "SSS",
+    "S S",
+    "S S"
+  ],
+  "key": {
+    "S": {
+      "type": "forge:ore_dict",
+      "ore": "ingotGilver"
+    }
+  },
+  "result": {
+    "item": "gamblenelite:gilver_leggings"
+  }
+}

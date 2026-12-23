@@ -1,0 +1,38 @@
+package io.github.boblercat.gamblenelite.client;
+
+import io.github.boblercat.gamblenelite.Tags;
+import io.github.boblercat.gamblenelite.init.ModItems;
+import net.minecraft.client.renderer.block.model.ModelResourceLocation;
+import net.minecraft.item.Item;
+import net.minecraftforge.client.event.ModelRegistryEvent;
+import net.minecraftforge.client.model.ModelLoader;
+import net.minecraftforge.common.config.Config;
+import net.minecraftforge.common.config.ConfigManager;
+import net.minecraftforge.fml.client.event.ConfigChangedEvent;
+import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
+import net.minecraftforge.fml.relauncher.Side;
+
+/** Client only: never reference this class from common code. */
+@Mod.EventBusSubscriber(modid = Tags.MOD_ID, value = Side.CLIENT)
+public final class ClientEvents {
+
+    private ClientEvents() {
+    }
+
+    @SubscribeEvent
+    public static void registerModels(ModelRegistryEvent event) {
+        for (Item item : ModItems.all()) {
+            ModelLoader.setCustomModelResourceLocation(item, 0, new ModelResourceLocation(item.getRegistryName(), "inventory"));
+        }
+    }
+
+    /** Saves changes made in the in-game config screen (Mods > GambleneLite > Config). */
+    @SubscribeEvent
+    public static void onConfigChanged(ConfigChangedEvent.OnConfigChangedEvent event) {
+        if (Tags.MOD_ID.equals(event.getModID())) {
+            ConfigManager.sync(Tags.MOD_ID, Config.Type.INSTANCE);
+        }
+    }
+
+}
