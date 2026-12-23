@@ -69,6 +69,13 @@ public final class ModItems {
     public static final Item TURN = setup(new Item(), "turn");
     public static final Item RIVER = setup(new Item(), "river");
 
+    // Slot Machine
+    public static final Item SLOT_MACHINE = setup(new ItemBlock(ModBlocks.SLOT_MACHINE), "slot_machine");
+    public static final Item STAKED_BOOK = setup(new Item().setMaxStackSize(1), "staked_book");
+
+    // Chips Maker
+    public static final Item CHIPS_MAKER = setup(new ItemBlock(ModBlocks.CHIPS_MAKER), "chips_maker");
+
     private ModItems() {
     }
 

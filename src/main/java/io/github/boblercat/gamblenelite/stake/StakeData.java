@@ -59,6 +59,30 @@ public final class StakeData {
         write(stack, MathHelper.clamp(slots, MIN_SLOTS, MAX_SLOTS), getStakes(stack));
     }
 
+    public static boolean isExtender(ItemStack stack) {
+        return EXTENDERS.contains(getExtenderName(stack));
+    }
+
+    /**
+     * Adds a slot and keeps the item's stakes.
+     *
+     * @return false if this extender is not the next one in the order, or the item has every slot already
+     */
+    public static boolean applyExtender(ItemStack stack, ItemStack extender) {
+        int slots = getSlots(stack);
+        if (slots >= MAX_SLOTS || !EXTENDERS.get(slots - MIN_SLOTS).equals(getExtenderName(extender))) {
+            return false;
+        }
+        setSlots(stack, slots + 1);
+        return true;
+    }
+
+    /** The item's name without the mod ID, or an empty string for items from other mods. */
+    private static String getExtenderName(ItemStack stack) {
+        ResourceLocation name = stack.getItem().getRegistryName();
+        return name != null && Tags.MOD_ID.equals(name.getNamespace()) ? name.getPath() : "";
+    }
+
     /** The item's stakes. Unknown IDs are left out. Changing the list does not change the item. */
     public static List<StakeInstance> getStakes(ItemStack stack) {
         List<StakeInstance> stakes = new ArrayList<>();

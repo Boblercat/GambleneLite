@@ -1,6 +1,7 @@
 package io.github.boblercat.gamblenelite.event;
 
 import io.github.boblercat.gamblenelite.Tags;
+import io.github.boblercat.gamblenelite.init.ModItems;
 import io.github.boblercat.gamblenelite.stake.StakeData;
 import io.github.boblercat.gamblenelite.stake.StakeInstance;
 import net.minecraft.entity.Entity;
@@ -51,6 +52,10 @@ public final class StakeHandler {
 
         EntityPlayer player = (EntityPlayer) attacker;
         ItemStack weapon = player.getHeldItemMainhand();
+        // A book only carries stakes. They do nothing until they are on an item.
+        if (weapon.getItem() == ModItems.STAKED_BOOK) {
+            return;
+        }
         float amount = event.getAmount();
         for (StakeInstance instance : StakeData.getStakes(weapon)) {
             amount = instance.stake.modifyDamageDealt(weapon, player, event.getEntityLiving(), instance.level, amount);

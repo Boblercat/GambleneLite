@@ -50,6 +50,7 @@ public abstract class Stake {
         return weight;
     }
 
+    /** Whether the stake can go on this gear. Not asked for books, which can hold any stake. */
     public boolean canApplyTo(ItemStack stack) {
         return true;
     }
