@@ -35,3 +35,21 @@ item.gamblenelite.large_blind.name=Large Blind
 item.gamblenelite.flop.name=Flop
 item.gamblenelite.turn.name=Turn
 item.gamblenelite.river.name=River
+
+# Stakes. In descriptions, %s is a number from the stake's class and %% is a percent sign.
+stake.gamblenelite.house_money.name=House Money
+stake.gamblenelite.house_money.desc=Each point of durability lost has a %s%% chance to be ignored.
+stake.gamblenelite.bad_beat.name=Bad Beat
+stake.gamblenelite.bad_beat.desc=Each point of durability lost has a %s%% chance to cost 1 extra.
+
+tooltip.gamblenelite.slots=Stakes: %s/%s
+
+commands.gamblenelite.usage=/gamblene add <stake> <level> OR /gamblene slots <number> OR /gamblene clear
+commands.gamblenelite.add=Added %s to the held item
+commands.gamblenelite.slots=The held item now has %s stake slot(s)
+commands.gamblenelite.clear=Removed all stakes from the held item
+commands.gamblenelite.invalid_item=Hold an item with durability in your main hand
+commands.gamblenelite.unknown_stake=There is no stake called %s
+commands.gamblenelite.cannot_apply=%s cannot go on this item
+commands.gamblenelite.no_free_slot=All %s stake slot(s) are in use
+commands.gamblenelite.slots_in_use=This item already has %s stakes. Clear them first
