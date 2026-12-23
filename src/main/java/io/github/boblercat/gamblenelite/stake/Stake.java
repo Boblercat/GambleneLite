@@ -17,6 +17,9 @@ import net.minecraft.util.text.TextFormatting;
  */
 public abstract class Stake {
 
+    /** How many rarity tiers a stake raises its item, unless the stake overrides {@link #getRarityBoost}. */
+    private static final int DEFAULT_RARITY_BOOST = 1;
+
     private final ResourceLocation id;
     private final boolean good;
     private final int maxLevel;
@@ -55,6 +58,19 @@ public abstract class Stake {
         return true;
     }
 
+    /** The color of the stake's name. Override it to give the stake its own color. */
+    public TextFormatting getColor() {
+        return good ? TextFormatting.GREEN : TextFormatting.RED;
+    }
+
+    /**
+     * How many tiers the stake raises its item's rarity, which colors the item's name: white, yellow, aqua, purple.
+     * Boosts do not add up: an item uses the highest one among its stakes. 0 means no boost.
+     */
+    public int getRarityBoost() {
+        return DEFAULT_RARITY_BOOST;
+    }
+
     /** The colored name, with the level in Roman numerals if the stake has levels. */
     public final ITextComponent getDisplayName(int level) {
         ITextComponent name = new TextComponentTranslation(langKey("name"));
@@ -62,7 +78,7 @@ public abstract class Stake {
             // Vanilla already has lang entries for the numerals.
             name.appendText(" ").appendSibling(new TextComponentTranslation("enchantment.level." + level));
         }
-        name.getStyle().setColor(good ? TextFormatting.GREEN : TextFormatting.RED);
+        name.getStyle().setColor(getColor());
         return name;
     }
 

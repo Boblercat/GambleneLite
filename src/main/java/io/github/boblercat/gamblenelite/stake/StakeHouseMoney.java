@@ -2,6 +2,7 @@ package io.github.boblercat.gamblenelite.stake;
 
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.item.ItemStack;
+import net.minecraft.util.text.TextFormatting;
 
 /** Good: each point of durability lost may be ignored. */
 public class StakeHouseMoney extends Stake {
@@ -10,6 +11,11 @@ public class StakeHouseMoney extends Stake {
 
     public StakeHouseMoney() {
         super("house_money", true, 3, 10);
+    }
+
+    @Override
+    public TextFormatting getColor() {
+        return TextFormatting.GREEN;
     }
 
     @Override

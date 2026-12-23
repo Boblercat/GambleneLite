@@ -15,6 +15,7 @@ import java.util.Map;
  *   <li>Add one {@code register} line below.
  *   <li>Add two lines to en_us.lang: {@code stake.gamblenelite.<name>.name} and {@code stake.gamblenelite.<name>.desc}.
  * </ol>
+ * Optional: override {@code getColor}, {@code getRarityBoost} or {@code canApplyTo} in the stake's class.
  * Never rename a stake that is in use: items are saved with its ID, and unknown IDs are ignored.
  */
 public final class StakeRegistry {
